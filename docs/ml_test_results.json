@@ -1,0 +1,207 @@
+{
+  "n": 20,
+  "correct": 17,
+  "accuracy": 85.0,
+  "avg_latency_ms": 21.9,
+  "min_latency_ms": 18.2,
+  "max_latency_ms": 32.7,
+  "confusion_matrix": {
+    "positive": {
+      "positive": 7,
+      "neutral": 0,
+      "negative": 0
+    },
+    "neutral": {
+      "positive": 2,
+      "neutral": 4,
+      "negative": 0
+    },
+    "negative": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 6
+    }
+  },
+  "results": [
+    {
+      "text": "Сегодня закрыл лабу по матану, чувствую себя горой!",
+      "expected": "positive",
+      "predicted": "positive",
+      "score": 0.8378471732139587,
+      "correct": true,
+      "tag": "учёба",
+      "latency_ms": 32.7
+    },
+    {
+      "text": "Отличная тренировка, новый рекорд в жиме лёжа",
+      "expected": "positive",
+      "predicted": "positive",
+      "score": 0.9097177982330322,
+      "correct": true,
+      "tag": "спорт",
+      "latency_ms": 19.9
+    },
+    {
+      "text": "Встретился с друзьями после долгого перерыва, было очень тепло",
+      "expected": "positive",
+      "predicted": "positive",
+      "score": 0.86092609167099,
+      "correct": true,
+      "tag": "друзья",
+      "latency_ms": 20.8
+    },
+    {
+      "text": "Защитил курсовую на отлично, наконец-то выдохнул",
+      "expected": "positive",
+      "predicted": "positive",
+      "score": 0.8471382856369019,
+      "correct": true,
+      "tag": "учёба",
+      "latency_ms": 20.5
+    },
+    {
+      "text": "Пробежал десятку впервые в жизни, ноги болят но я счастлив",
+      "expected": "positive",
+      "predicted": "positive",
+      "score": 0.7715198993682861,
+      "correct": true,
+      "tag": "спорт",
+      "latency_ms": 21.4
+    },
+    {
+      "text": "Купил себе новую механическую клавиатуру, кайфую от звука",
+      "expected": "positive",
+      "predicted": "positive",
+      "score": 0.9013326168060303,
+      "correct": true,
+      "tag": "хобби",
+      "latency_ms": 21.8
+    },
+    {
+      "text": "Сходил с девушкой в кино, отличный вечер",
+      "expected": "positive",
+      "predicted": "positive",
+      "score": 0.8899622559547424,
+      "correct": true,
+      "tag": "семья",
+      "latency_ms": 18.2
+    },
+    {
+      "text": "На работе аврал, начальник наорал, чувствую полное выгорание",
+      "expected": "negative",
+      "predicted": "negative",
+      "score": -0.8170549273490906,
+      "correct": true,
+      "tag": "работа",
+      "latency_ms": 21.9
+    },
+    {
+      "text": "Завалил экзамен по статистике, теперь пересдача",
+      "expected": "negative",
+      "predicted": "neutral",
+      "score": 0.0,
+      "correct": false,
+      "tag": "учёба",
+      "latency_ms": 20.7
+    },
+    {
+      "text": "Поссорился с родителями из-за денег, настроение ниже плинтуса",
+      "expected": "negative",
+      "predicted": "negative",
+      "score": -0.8653742074966431,
+      "correct": true,
+      "tag": "семья",
+      "latency_ms": 22.5
+    },
+    {
+      "text": "Третий день не могу нормально спать, голова раскалывается",
+      "expected": "negative",
+      "predicted": "negative",
+      "score": -0.8667752146720886,
+      "correct": true,
+      "tag": "сон",
+      "latency_ms": 21.3
+    },
+    {
+      "text": "Опять переработка до ночи, никакой жизни вне работы",
+      "expected": "negative",
+      "predicted": "negative",
+      "score": -0.6046059131622314,
+      "correct": true,
+      "tag": "работа",
+      "latency_ms": 21.8
+    },
+    {
+      "text": "Простыл, лежу с температурой, всё валится из рук",
+      "expected": "negative",
+      "predicted": "negative",
+      "score": -0.8887869119644165,
+      "correct": true,
+      "tag": null,
+      "latency_ms": 21.8
+    },
+    {
+      "text": "Дедлайн горит, ничего не успеваю, паника",
+      "expected": "negative",
+      "predicted": "negative",
+      "score": -0.8744027614593506,
+      "correct": true,
+      "tag": "учёба",
+      "latency_ms": 19.8
+    },
+    {
+      "text": "Обычный день, утром кофе, потом пары, вечером сериал",
+      "expected": "neutral",
+      "predicted": "neutral",
+      "score": 0.0,
+      "correct": true,
+      "tag": "учёба",
+      "latency_ms": 24.0
+    },
+    {
+      "text": "Сделал домашку по англу, ничего особенного",
+      "expected": "neutral",
+      "predicted": "positive",
+      "score": 0.5896124839782715,
+      "correct": false,
+      "tag": "учёба",
+      "latency_ms": 21.6
+    },
+    {
+      "text": "Сходил в магазин за продуктами на неделю",
+      "expected": "neutral",
+      "predicted": "neutral",
+      "score": 0.0,
+      "correct": true,
+      "tag": null,
+      "latency_ms": 22.8
+    },
+    {
+      "text": "Прочитал главу из книги перед сном",
+      "expected": "neutral",
+      "predicted": "neutral",
+      "score": 0.0,
+      "correct": true,
+      "tag": "хобби",
+      "latency_ms": 20.5
+    },
+    {
+      "text": "Поработал над пет-проектом часа два, продвинулся",
+      "expected": "neutral",
+      "predicted": "positive",
+      "score": 0.714168131351471,
+      "correct": false,
+      "tag": "хобби",
+      "latency_ms": 21.9
+    },
+    {
+      "text": "Позвонил маме, поговорили минут двадцать",
+      "expected": "neutral",
+      "predicted": "neutral",
+      "score": 0.0,
+      "correct": true,
+      "tag": "семья",
+      "latency_ms": 21.5
+    }
+  ]
+}
